@@ -68,6 +68,15 @@ h3 { font-size: 18px; margin: 0; }
 .project {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px;
 }
+.project.has-shot { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: start; }
+.shot {
+  width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+@media (max-width: 640px) {
+  .project.has-shot { grid-template-columns: 1fr; }
+  .shot { max-width: 220px; justify-self: center; }
+}
 .project-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
 .tag { font-size: 12px; padding: 3px 9px; border-radius: 99px; background: var(--chip); color: var(--muted); }
 .project p { color: var(--muted); margin: 0 0 16px; }
