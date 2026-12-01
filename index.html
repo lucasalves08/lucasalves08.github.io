@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucas Santos · Desenvolvedor iOS</title>
+  <meta name="description" content="Lucas Santos, desenvolvedor iOS com mais de 7 anos de experiência em Swift, SwiftUI e UIKit.">
+  <meta property="og:title" content="Lucas Santos · Desenvolvedor iOS">
+  <meta property="og:description" content="Desenvolvedor iOS com mais de 7 anos de experiência em Swift, SwiftUI e UIKit.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top">LS</a>
+      <nav>
+        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#experiencia" data-i18n="nav.experience">Experiência</a>
+        <a href="#competencias" data-i18n="nav.skills">Competências</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+      </nav>
+      <button id="lang" class="lang" type="button" aria-label="Mudar idioma / Switch language">EN</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Desenvolvedor iOS · Araras, SP · Remoto</p>
+      <h1>Lucas Santos</h1>
+      <p class="lead" data-i18n="hero.lead">Mais de 7 anos criando apps nativos para o ecossistema Apple com Swift, SwiftUI e UIKit, com foco em qualidade, testes e arquitetura que o time consegue evoluir.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projetos" data-i18n="hero.cta">Ver projetos</a>
+        <a class="btn" href="cv-lucas-santos.pdf" download data-i18n="hero.cv">Baixar currículo</a>
+      </div>
+    </section>
+
+    <section id="projetos" class="wrap section">
+      <h2 data-i18n="projects.title">Projetos</h2>
+      <article class="project">
+        <div class="project-head">
+          <h3>Home SDUI</h3>
+          <span class="tag" data-i18n="projects.status">Em desenvolvimento</span>
+        </div>
+        <p data-i18n="projects.sdui.desc">Home de um app de banco digital montada por Server Driven UI: o servidor envia um JSON com saldo, atalhos, banners e carrosséis, e o app renderiza tudo de forma nativa. Inclui Remote Config para ligar e desligar seções, cache offline e testes automatizados.</p>
+        <ul class="chips">
+          <li>Swift</li><li>SwiftUI</li><li>Combine</li><li>MVVM-C</li><li>Clean Architecture</li><li>BDD</li>
+          <li>async/await</li><li>SPM</li><li>Remote Config</li><li>XCTest</li><li>XCUITest</li>
+        </ul>
+        <a class="link" href="https://github.com/lucasalves08/home-sdui-ios" target="_blank" rel="noopener" data-i18n="projects.code">Ver código no GitHub →</a>
+      </article>
+    </section>
+
+    <section id="experiencia" class="wrap section">
+      <h2 data-i18n="exp.title">Experiência</h2>
+      <ol class="timeline">
+        <li>
+          <div class="when">2019 – <span data-i18n="exp.now">atual</span></div>
+          <div>
+            <h3>Venturus <span class="where">· Campinas, SP</span></h3>
+            <p class="role" data-i18n="exp.v.roles">Assistente Técnico → Analista de Desenvolvimento Júnior → Analista de Desenvolvimento Pleno (iOS)</p>
+            <ul>
+              <li data-i18n="exp.v.1">Liderei a refatoração de código legado crítico, reduzindo a dívida técnica e aumentando a produtividade do time.</li>
+              <li data-i18n="exp.v.2">Introduzi SwiftUI e Swift Concurrency no projeto, modernizando a arquitetura do aplicativo.</li>
+              <li data-i18n="exp.v.3">Implementei uma suíte de testes unitários e de UI com XCTest, reduzindo os bugs em produção.</li>
+              <li data-i18n="exp.v.4">Faço mentoria de desenvolvedores júnior e pleno por meio de code reviews, com foco em qualidade, performance e SOLID.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when">2019</div>
+          <div>
+            <h3>Luxfacta IT Solutions <span class="where">· Rio Claro, SP</span></h3>
+            <p class="role" data-i18n="exp.l.roles">Estagiário → Desenvolvedor Mobile</p>
+            <ul>
+              <li data-i18n="exp.l.1">Desenvolvi funcionalidades para apps nativos iOS (Swift) e Android (Java/Kotlin), com telas alimentadas por APIs REST.</li>
+              <li data-i18n="exp.l.2">Efetivado como desenvolvedor ao fim do estágio, pelo desempenho acima da média.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="competencias" class="wrap section">
+      <h2 data-i18n="skills.title">Competências</h2>
+      <div class="skills">
+        <div><h3 data-i18n="skills.lang">Linguagens e UI</h3><p>Swift, Objective-C, SwiftUI, UIKit</p></div>
+        <div><h3 data-i18n="skills.arch">Arquitetura</h3><p>MVVM, SOLID, Swift Concurrency</p></div>
+        <div><h3 data-i18n="skills.quality">Qualidade</h3><p>XCTest, code review, CI/CD (Fastlane, Xcode Cloud)</p></div>
+        <div><h3 data-i18n="skills.data">Dados e rede</h3><p>Core Data, SwiftData, APIs REST, Alamofire</p></div>
+        <div><h3 data-i18n="skills.tools">Ferramentas</h3><p>Git, SPM, CocoaPods, Scrum, Kanban</p></div>
+        <div><h3 data-i18n="skills.edu">Formação</h3><p data-i18n="skills.edu.v">Engenharia de Computação · FHO Uniararas · Inglês avançado</p></div>
+      </div>
+    </section>
+
+    <section id="contato" class="wrap section contact">
+      <h2 data-i18n="contact.title">Vamos conversar</h2>
+      <p data-i18n="contact.text">Estou aberto a oportunidades como desenvolvedor iOS, no Brasil ou remotas.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:lucasalves0828@gmail.com">E-mail</a>
+        <a class="btn" href="https://www.linkedin.com/in/lucasalves08" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/lucasalves08" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">© 2026 Lucas Santos</footer>
+  <script src="i18n.js"></script>
+</body>
+</html>
