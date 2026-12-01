@@ -29,6 +29,7 @@ body {
   font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
   background: var(--bg);
   color: var(--text);
+  caret-color: transparent;
 }
 a { color: inherit; }
 .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
