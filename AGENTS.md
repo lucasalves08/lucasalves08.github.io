@@ -1,11 +1,12 @@
 # Portfolio
 
 Personal site presenting Lucas Santos as an iOS developer: about, projects, experience, skills, contact.
-Served by GitHub Pages from `main` at https://lucasalves08.github.io.
+Served by Cloudflare Pages from `main` at https://lucassantos.pages.dev. The old address,
+https://lucasalves08.github.io, only forwards to it.
 
 ## Commands
 
-- No build, no dependencies, no test suite. The files in the repository are what GitHub Pages serves.
+- No build, no dependencies, no test suite. The files in the repository are what Cloudflare Pages serves.
 - Preview: open `index.html` in a browser (or the built-in browser pane). Check at 375 px and at desktop width,
   in Portuguese and in English (the EN/PT button).
 
@@ -28,7 +29,7 @@ Served by GitHub Pages from `main` at https://lucasalves08.github.io.
 
 - The site MUST keep working by opening `index.html`: no build step, no package manager, no framework.
 
-Rationale: one page, served as is by GitHub Pages; a build would add work without adding value.
+Rationale: one page, served as is by Cloudflare Pages; a build would add work without adding value.
 
 ### II. Published changes must reach the visitor
 
