@@ -1,8 +1,7 @@
 # Portfolio
 
 Personal site presenting Lucas Santos as an iOS developer: about, projects, experience, skills, contact.
-Served by Cloudflare Pages from `main` at https://lucassantos.pages.dev. The old address,
-https://lucasalves08.github.io, only forwards to it.
+Served by Cloudflare Pages from `main` at https://lucassantos.pages.dev.
 
 ## Commands
 
