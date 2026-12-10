@@ -3,32 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lucas Santos · Desenvolvedor iOS</title>
+  <title data-i18n="page.title">Lucas Santos · Desenvolvedor iOS</title>
   <meta name="description" content="Lucas Santos, desenvolvedor iOS com mais de 7 anos de experiência em Swift, SwiftUI e UIKit.">
   <meta property="og:title" content="Lucas Santos · Desenvolvedor iOS">
   <meta property="og:description" content="Desenvolvedor iOS com mais de 7 anos de experiência em Swift, SwiftUI e UIKit.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://lucasalves08.github.io/assets/home-sdui.png?v=2">
-  <meta name="theme-color" content="#0b0d12">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:image" content="https://lucasalves08.github.io/assets/home-sdui.png?v=4">
+  <meta name="theme-color" content="#0f0e0e">
+  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico?v=3" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@118,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=24">
 </head>
-<body>
-  <div class="bg-glow" aria-hidden="true"></div>
-
+<body class="on-hero big-name">
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="#top"><span class="brand-mark">LS</span><span class="brand-name">Lucas Santos</span></a>
+      <a class="brand" href="#top"><span class="brand-mark"><svg viewBox="0 0 180 154" aria-hidden="true"><path d="M44.5 44.5 77 77l-32.5 32.5" stroke-width="18"/><path class="cursor" d="M90 109h51" stroke-width="13"/></svg></span><span class="brand-name">Lucas Santos</span></a>
       <nav>
-        <a href="#sobre" data-i18n="nav.about">Sobre</a>
         <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#sobre" data-i18n="nav.about">Sobre</a>
         <a href="#experiencia" data-i18n="nav.experience">Experiência</a>
-        <a href="#competencias" data-i18n="nav.skills">Competências</a>
         <a href="#contato" data-i18n="nav.contact">Contato</a>
       </nav>
       <button id="lang" class="lang" type="button" aria-label="Mudar idioma / Switch language">EN</button>
@@ -37,223 +34,165 @@
 
   <main id="top">
     <!-- HERO -->
-    <section class="hero wrap">
-      <div class="hero-text">
-        <p class="status"><span class="dot"></span><span data-i18n="hero.status">Aberto a novas oportunidades</span></p>
-        <p class="hero-name"><span class="grad">Lucas Santos</span> · <span data-i18n="hero.role">Desenvolvedor iOS</span></p>
-        <h1 data-i18n="hero.title">Apps iOS nativos, com código que o time consegue evoluir.</h1>
-        <p class="lead" data-i18n="hero.lead">Desenvolvo para o ecossistema Apple há mais de 7 anos. Na Venturus, cuido de praticamente todo o app iOS: arquitetura, modernização do código legado, testes e code review. Também construo para web e Android.</p>
-        <div class="actions">
-          <a class="btn primary" href="#projetos" data-i18n="hero.cta">Ver projetos</a>
-          <a class="btn" href="cv-lucas-santos.pdf" download data-i18n="hero.cv">Baixar currículo</a>
+    <section class="hero">
+      <div class="wrap"><div class="hero-text">
+        <div class="name">
+          <h1><span>Lucas</span> <span>Santos</span></h1>
+          <button class="switch" type="button"><span class="switch-label"><span data-i18n="hero.status">Aberto a novas oportunidades</span><span class="reply" data-i18n="hero.off1">E se for na sua empresa?</span><span class="reply" data-i18n="hero.off2">Nem um cafezinho?</span><span class="reply" data-i18n="hero.off3">Calma, nem ouvi a proposta</span></span><i aria-hidden="true"></i></button>
         </div>
-        <ul class="socials">
-          <li><a href="https://github.com/lucasalves08" target="_blank" rel="noopener">GitHub ↗</a></li>
-          <li><a href="https://www.linkedin.com/in/lucasalves08" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-          <li><a href="mailto:lucasalves0828@gmail.com">E-mail ↗</a></li>
-        </ul>
-      </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="phone">
-          <img src="assets/home-sdui.png?v=2" alt="">
+        <div class="hero-foot">
+          <div>
+            <p class="role" data-i18n="hero.role">Desenvolvedor iOS</p>
+            <p class="lead" data-i18n="hero.lead">Faço apps nativos para iOS e também trabalho com web.</p>
+            <ul class="socials">
+              <li><a href="https://github.com/lucasalves08" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/lucasalves08" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="mailto:lucasalves0828@gmail.com" data-i18n="hero.mail">E-mail</a></li>
+            </ul>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="#projetos" data-i18n="hero.cta">Ver projetos</a>
+            <a class="btn" href="cv-lucas-santos.pdf" download data-i18n="hero.cv">Baixar currículo</a>
+          </div>
         </div>
-        <div class="float-card fc-1"><span class="mono">{ "type": "banner" }</span></div>
-        <div class="float-card fc-2"><span class="check">✓</span> <span data-i18n="hero.tests">23 testes passando</span></div>
-      </div>
+      </div></div>
     </section>
 
-    <!-- SOBRE -->
-    <section id="sobre" class="wrap section about">
-      <div class="about-text reveal">
-        <p class="kicker" data-i18n="about.kicker">Sobre</p>
-        <h2 data-i18n="about.title">Do estágio à modernização de apps em produção</h2>
-        <p data-i18n="about.p1">Comecei no mobile em 2019, como estagiário na Luxfacta, criando funcionalidades para apps iOS e Android. Fui efetivado ao fim do estágio e, no mesmo ano, entrei na Venturus, onde estou até hoje.</p>
-        <p data-i18n="about.p2">Na Venturus, comecei como Assistente Técnico e cresci até cuidar de praticamente todo o app iOS. Liderei a refatoração de partes críticas do código legado, levei SwiftUI e Swift Concurrency para o projeto e implementei a suíte de testes unitários e de UI.</p>
-        <p data-i18n="about.p3">O que mais me motiva é deixar o código melhor do que encontrei: arquitetura clara, testes que dão confiança para entregar e code reviews que ajudam o time a crescer. Por isso também faço mentoria de desenvolvedores júnior e pleno.</p>
+    <!-- O QUE EU FAÇO -->
+    <section class="wrap do reveal" aria-labelledby="do-title">
+      <h2 id="do-title" class="sr" data-i18n="do.title">O que eu faço</h2>
+      <div>
+        <h3>iOS</h3>
+        <p data-i18n="do.ios">Meu trabalho desde 2019. Cuido de um app em produção, com código novo e legado.</p>
+        <ul class="stack"><li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>Swift Concurrency</li><li>Core Data</li><li>XCTest</li></ul>
       </div>
-      <div class="about-cards">
-        <div class="mini reveal">
-          <span class="mini-ico">⟳</span>
-          <h3 data-i18n="about.c1.t">Modernização</h3>
-          <p data-i18n="about.c1.d">Refatoração de código legado e adoção de SwiftUI e Swift Concurrency.</p>
-        </div>
-        <div class="mini reveal">
-          <span class="mini-ico">✓</span>
-          <h3 data-i18n="about.c2.t">Qualidade</h3>
-          <p data-i18n="about.c2.d">XCTest, XCUITest, SwiftLint e CI para pegar o bug antes do usuário.</p>
-        </div>
-        <div class="mini reveal">
-          <span class="mini-ico">↗</span>
-          <h3 data-i18n="about.c3.t">Time</h3>
-          <p data-i18n="about.c3.d">Mentoria e code review com foco em qualidade, performance e SOLID.</p>
-        </div>
+      <div>
+        <h3>Web</h3>
+        <p data-i18n="do.web">Projetos completos: banco de dados, login, telas e publicação.</p>
+        <ul class="stack"><li>TypeScript</li><li>React</li><li>Astro</li><li>Supabase</li><li>Cloudflare</li><li>Playwright</li></ul>
+      </div>
+      <div>
+        <h3>Android</h3>
+        <p data-i18n="do.android">Trabalhei com apps nativos no meu primeiro emprego, em 2019.</p>
+        <ul class="stack"><li>Kotlin</li><li>Java</li></ul>
       </div>
     </section>
 
     <!-- PROJETOS -->
     <section id="projetos" class="wrap section">
-      <p class="kicker" data-i18n="projects.kicker">Projeto iOS em destaque</p>
-      <h2 data-i18n="projects.title">Uma home de banco montada pelo servidor</h2>
+      <h2 data-i18n="projects.title">Projetos</h2>
 
-      <article class="case reveal">
-        <div class="case-visual">
-          <div class="phone small">
-            <img src="assets/home-sdui.png?v=2" loading="lazy"
-                 alt="Tela inicial do app Home SDUI com saudação, saldo, atalhos de Pix, pagamento, transferência e cartão, banner de cashback e carrossel de ofertas">
+      <article class="project">
+        <div class="project-text">
+          <p class="tag" data-i18n="projects.mosaico.tag">iOS · Em desenvolvimento</p>
+          <h3>Mosaico</h3>
+          <p class="pitch" data-i18n="projects.mosaico.pitch">A tela inicial de um banco digital fictício, montada a partir de um JSON que vem do servidor.</p>
+          <p data-i18n="projects.mosaico.d">Dá para trocar um banner ou mudar a ordem da tela sem publicar o app de novo na App Store. Se a internet cai, ele mostra a última tela salva. Se chega um bloco que aquela versão não conhece, ele ignora e continua funcionando. São 23 testes, rodados no CI.</p>
+          <ul class="stack"><li>Swift</li><li>SwiftUI</li><li>Combine</li><li>MVVM-C</li><li>Clean Architecture</li><li>XCTest</li><li>GitHub Actions</li></ul>
+          <div class="case-links">
+            <a href="https://github.com/lucasalves08/home-sdui-ios" target="_blank" rel="noopener" data-i18n="projects.code">Ver código no GitHub</a>
+            <a href="https://github.com/lucasalves08/home-sdui-ios/actions" target="_blank" rel="noopener" data-i18n="projects.ci">Ver testes no CI</a>
           </div>
         </div>
-        <div class="case-body">
-          <div class="case-head">
-            <h3>Home SDUI</h3>
-            <span class="tag" data-i18n="projects.status">Em desenvolvimento</span>
+        <div class="stage stage-phone">
+          <div class="phone-area" data-phone3d role="img" data-i18n-aria="hero.alt" aria-label="Tela inicial do app Mosaico em um iPhone: saldo, atalhos, banners e ofertas">
+            <div class="phone"><img src="assets/home-sdui.webp?v=1" width="1206" height="2622" loading="lazy" alt=""></div>
           </div>
-          <p class="case-sub" data-i18n="projects.sdui.sub">Server Driven UI em SwiftUI: o padrão que apps grandes usam para mudar telas sem lançar uma nova versão.</p>
+          <p class="hint" data-i18n="projects.hint">Arraste para girar</p>
+        </div>
+      </article>
 
-          <div class="psr">
-            <div>
-              <h4 data-i18n="psr.problem">Problema</h4>
-              <p data-i18n="psr.problem.t">Em um app de banco, trocar a ordem da home ou lançar um banner normalmente exige nova versão, revisão da App Store e esperar os usuários atualizarem.</p>
-            </div>
-            <div>
-              <h4 data-i18n="psr.solution">Solução</h4>
-              <p data-i18n="psr.solution.t">O servidor descreve a tela em JSON (saldo, atalhos, banners e carrosséis) e o app transforma cada bloco em um componente SwiftUI nativo. Seções podem ser desligadas por Remote Config, e a última home fica em cache para funcionar offline.</p>
-            </div>
-            <div>
-              <h4 data-i18n="psr.result">Resultado</h4>
-              <p data-i18n="psr.result.t">A home muda só editando o JSON. Tipos que o app ainda não conhece são ignorados sem quebrar versões antigas, e 23 testes (unitários e de UI) rodam no CI a cada push.</p>
-            </div>
-          </div>
-
-          <ul class="chips">
-            <li>Swift</li><li>SwiftUI</li><li>Combine</li><li>MVVM-C</li><li>Clean Architecture</li><li>async/await</li>
-            <li>SPM</li><li>Remote Config</li><li>XCTest</li><li>XCUITest</li><li>BDD</li><li>GitHub Actions</li>
+      <article class="project reverse">
+        <div class="project-text">
+          <p class="tag" data-i18n="projects.panel.tag">Web · Em testes</p>
+          <h3 data-i18n="more.panel.t">Painel de qualidade de obras</h3>
+          <p class="pitch" data-i18n="projects.panel.pitch">Mostra quais verificações de qualidade uma obra já deveria ter feito e ainda não fez.</p>
+          <p data-i18n="more.panel.d">A equipe de qualidade de uma construtora importa três planilhas, e o painel compara o que foi planejado, o que foi executado e o que foi verificado. No sistema antigo, cada pessoa importava as planilhas no próprio navegador. Agora todos consultam os mesmos dados, e cada um só vê as obras que pode acessar.</p>
+          <ul class="stack"><li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Cloudflare Pages</li><li>Playwright</li></ul>
+          <p class="note" data-i18n="more.panel.note">O código é fechado. O próximo passo é atender outras construtoras.</p>
+        </div>
+        <div class="carousel" role="group" data-i18n-aria="more.panel.label" aria-label="Telas do painel, com dados fictícios">
+          <ul class="slides" tabindex="0">
+            <li>
+              <img class="shot" src="assets/quality-dashboard.webp?v=1" width="1280" height="860" loading="lazy" alt="">
+              <p data-i18n="more.panel.s1">Mapa da obra: cada linha é um pavimento, cada coluna é um serviço, e o vermelho mostra o que ficou sem verificação.</p>
+            </li>
+            <li>
+              <img class="shot" src="assets/quality-home.webp?v=1" width="1280" height="860" loading="lazy" alt="">
+              <p data-i18n="more.panel.s2">Início: o que precisa de atenção na obra hoje.</p>
+            </li>
+            <li>
+              <img class="shot" src="assets/quality-issues.webp?v=1" width="1280" height="860" loading="lazy" alt="">
+              <p data-i18n="more.panel.s3">Não conformidades: o que foi reprovado, onde, por qual fornecedor e há quantos dias.</p>
+            </li>
           </ul>
-          <div class="case-links">
-            <a class="btn primary small" href="https://github.com/lucasalves08/home-sdui-ios" target="_blank" rel="noopener" data-i18n="projects.code">Ver código no GitHub</a>
-            <a class="btn small" href="https://github.com/lucasalves08/home-sdui-ios/actions" target="_blank" rel="noopener" data-i18n="projects.ci">Ver CI</a>
+          <div class="carousel-foot">
+            <p data-i18n="more.panel.cap">Arraste para o lado. Dados fictícios.</p>
+            <span class="count" aria-live="polite">1 / 3</span>
+            <button class="arrow prev" type="button" hidden data-i18n-aria="carousel.prev" aria-label="Imagem anterior">‹</button>
+            <button class="arrow next" type="button" hidden data-i18n-aria="carousel.next" aria-label="Próxima imagem">›</button>
           </div>
         </div>
       </article>
+
+      <p class="side-project"><span data-i18n="projects.side">Projeto pessoal:</span> <a href="https://tibianerd.lucas-alves0828.workers.dev/" target="_blank" rel="noopener">TibiaNerd</a><span data-i18n="projects.side.d">, ferramentas para jogadores de Tibia.</span></p>
     </section>
 
-    <!-- OUTROS PROJETOS -->
-    <section class="wrap section more">
-      <p class="kicker" data-i18n="more.kicker">Também construo para web</p>
-      <h2 data-i18n="more.title">Projetos web</h2>
-      <div class="more-grid">
-        <article class="side-card reveal">
-          <div class="browser">
-            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>tibianerd</span></div>
-            <img class="browser-shot" src="assets/tibianerd.jpg" width="932" height="544" loading="lazy" alt="Página inicial do TibiaNerd com as ferramentas Charms, Procurar grupo, Minhas hunts, Consulta de monstros, Calculadora de exercise e Imbuements">
-          </div>
-          <div class="side-body">
-            <div class="case-head"><h3>TibiaNerd</h3><span class="tag live" data-i18n="more.live">No ar</span></div>
-            <p data-i18n="more.tibia.d">Site com ferramentas para jogadores de Tibia: melhor charm por criatura, busca de grupo para caçar e análise de sessões de hunt (XP, lucro e monstros por hora). Tem login, banco de dados e testes de ponta a ponta para cada ferramenta.</p>
-            <ul class="chips small"><li>TypeScript</li><li>React</li><li>Astro</li><li>Cloudflare Workers</li><li>D1</li><li>Vitest</li><li>Playwright</li></ul>
-            <div class="case-links">
-              <a class="btn primary small" href="https://tibianerd.lucas-alves0828.workers.dev/" target="_blank" rel="noopener" data-i18n="more.open">Abrir site</a>
-              <a class="btn small" href="https://github.com/lucasalves08/tibianerd" target="_blank" rel="noopener" data-i18n="more.code">Código</a>
-            </div>
-          </div>
-        </article>
-        <article class="side-card reveal">
-          <div class="browser" aria-hidden="true">
-            <div class="browser-bar"><i></i><i></i><i></i><span data-i18n="more.panel.bar">painel de qualidade</span></div>
-            <div class="browser-body panel">
-              <div class="kpis"><span><b>FVS</b><em>92%</em></span><span><b>NC</b><em>14</em></span><span><b data-i18n="more.panel.k3">Avanço</b><em>68%</em></span></div>
-              <div class="bars"><i style="height:55%"></i><i style="height:72%"></i><i style="height:40%"></i><i style="height:86%"></i><i style="height:64%"></i><i style="height:78%"></i><i style="height:50%"></i></div>
-            </div>
-          </div>
-          <div class="side-body">
-            <div class="case-head"><h3 data-i18n="more.panel.t">Painel de qualidade de obras</h3><span class="tag live" data-i18n="more.private">Em uso</span></div>
-            <p data-i18n="more.panel.d">Sistema web para acompanhar a qualidade de obras, entregue e em uso no dia a dia das obras de uma construtora. Agora está virando um produto white-label. Importa planilhas dos sistemas de obra, mostra fichas de verificação (FVS), não conformidades e avanço físico, e gera relatórios em PDF. Só entra quem é convidado, e as permissões de administrador, editor e visualizador são garantidas no próprio banco.</p>
-            <ul class="chips small"><li>React</li><li>TypeScript</li><li>Vite</li><li>Supabase</li><li>PostgreSQL (RLS)</li><li>Cloudflare Pages</li><li>Vitest</li><li>Playwright</li><li>GitHub Actions</li></ul>
-            <p class="note" data-i18n="more.panel.note">Produto comercial, por isso o código não é público.</p>
-          </div>
-        </article>
+    <!-- SOBRE -->
+    <section id="sobre" class="wrap section">
+      <h2 data-i18n="about.title">Desenvolvedor mobile desde 2019</h2>
+      <div class="about-body reveal">
+        <div class="about-text">
+          <p data-i18n="about.p1">Comecei em 2019 como estagiário na Luxfacta, trabalhando em apps iOS e Android. Fui efetivado no fim do estágio e, no mesmo ano, entrei na Venturus, onde estou até hoje.</p>
+          <p data-i18n="about.p2">Na Venturus, comecei como Assistente Técnico e hoje cuido de praticamente todo o app iOS.</p>
+          <p data-i18n="about.p3">Gosto de pegar código antigo e deixar mais fácil de entender, testar e mudar. Também oriento desenvolvedores júnior e pleno do time.</p>
+          <p data-i18n="about.p4">Sou formado em Engenharia de Computação pela FHO Uniararas e tenho inglês avançado.</p>
+        </div>
       </div>
     </section>
 
     <!-- EXPERIÊNCIA -->
     <section id="experiencia" class="wrap section">
-      <p class="kicker" data-i18n="exp.kicker">Trajetória</p>
       <h2 data-i18n="exp.title">Experiência</h2>
-      <ol class="timeline">
+      <ol class="rows">
         <li class="reveal">
-          <div class="when">2019 — <span data-i18n="exp.now">hoje</span></div>
-          <div class="tl-card">
+          <div class="when"><span data-i18n="exp.now">Desde 2019</span></div>
+          <div>
             <h3>Venturus <span class="where">· Campinas, SP</span></h3>
             <p class="role-line" data-i18n="exp.v.role">Desenvolvedor iOS</p>
-            <ul>
-              <li data-i18n="exp.v.1">Liderei a refatoração de partes críticas do código legado, reduzindo a dívida técnica e deixando o time mais produtivo para entregar novas funcionalidades.</li>
-              <li data-i18n="exp.v.2">Introduzi SwiftUI e Swift Concurrency no projeto, modernizando a arquitetura e a forma como o time escreve telas e código assíncrono.</li>
-              <li data-i18n="exp.v.3">Implementei a suíte de testes unitários e de UI com XCTest, o que reduziu os bugs que chegavam à produção.</li>
-              <li data-i18n="exp.v.4">Faço mentoria de desenvolvedores júnior e pleno em code reviews, com foco em qualidade, performance e princípios SOLID.</li>
+            <p class="exp-lead" data-i18n="exp.v.app">App corporativo para iPad e Mac, usado para treinar modelos de visão computacional. A pessoa envia imagens, marca o que aparece nelas com o Apple Pencil ou o mouse e usa essas marcações para treinar o modelo.</p>
+            <ul class="bullets">
+              <li data-i18n="exp.v.1">Estou no projeto desde o começo: fiz da barra de desenho para Apple Pencil, em 2020, à adaptação para o Mac.</li>
+              <li data-i18n="exp.v.2">Migrei o app para o ciclo de vida por scenes. Sem isso, ele não abria no iOS 27 e os testes não rodavam.</li>
+              <li data-i18n="exp.v.3">Corrigi o upload em segundo plano, que perdia o login ao enviar muitas imagens em uma rede lenta.</li>
+              <li data-i18n="exp.v.4">Comecei a usar SwiftUI e @Observable no app, que é feito em UIKit, e planejei a migração completa em fases.</li>
+              <li data-i18n="exp.v.5">Escrevi a maior parte dos testes unitários que entraram em 2026. Hoje são mais de 2.700.</li>
+              <li data-i18n="exp.v.6">Oriento desenvolvedores júnior e pleno em code reviews, principalmente em qualidade, performance e SOLID.</li>
             </ul>
-            <ul class="chips small"><li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>Swift Concurrency</li><li>XCTest</li><li>SwiftLint</li></ul>
+            <ul class="stack"><li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>Mac Catalyst</li><li>XCTest</li><li>SwiftLint</li></ul>
           </div>
         </li>
         <li class="reveal">
           <div class="when">2019</div>
-          <div class="tl-card">
+          <div>
             <h3>Luxfacta IT Solutions <span class="where">· Rio Claro, SP</span></h3>
             <p class="role-line" data-i18n="exp.l.role">Desenvolvedor Mobile · iOS e Android</p>
-            <ul>
+            <ul class="bullets">
               <li data-i18n="exp.l.1">Desenvolvi funcionalidades para apps nativos iOS (Swift) e Android (Java/Kotlin), integrando as telas a APIs REST.</li>
-              <li data-i18n="exp.l.2">Fui efetivado como desenvolvedor ao fim do estágio, pelo desempenho acima da média.</li>
+              <li data-i18n="exp.l.2">Fui efetivado no fim do estágio, pelo desempenho acima da média.</li>
             </ul>
-            <ul class="chips small"><li>Swift</li><li>Java</li><li>Kotlin</li><li>APIs REST</li></ul>
+            <ul class="stack"><li>Swift</li><li>Java</li><li>Kotlin</li><li>APIs REST</li></ul>
           </div>
         </li>
       </ol>
-    </section>
-
-    <!-- COMPETÊNCIAS (bento) -->
-    <section id="competencias" class="wrap section">
-      <p class="kicker" data-i18n="skills.kicker">Stack</p>
-      <h2 data-i18n="skills.title">Competências</h2>
-      <div class="bento">
-        <div class="tile t-wide reveal">
-          <h3 data-i18n="skills.lang">Linguagens e UI</h3>
-          <div class="big-tags"><span>Swift</span><span>SwiftUI</span><span>UIKit</span><span>Objective-C</span></div>
-        </div>
-        <div class="tile reveal">
-          <h3 data-i18n="skills.arch">Arquitetura</h3>
-          <p>MVVM, MVVM-C, SOLID, Swift Concurrency</p>
-        </div>
-        <div class="tile reveal">
-          <h3 data-i18n="skills.quality">Qualidade</h3>
-          <p>XCTest, XCUITest, SwiftLint, code review, CI/CD (Fastlane, Xcode Cloud)</p>
-        </div>
-        <div class="tile reveal">
-          <h3 data-i18n="skills.data">Dados e rede</h3>
-          <p>Core Data, SwiftData, APIs REST, Alamofire</p>
-        </div>
-        <div class="tile reveal">
-          <h3 data-i18n="skills.tools">Ferramentas</h3>
-          <p>Git, SPM, CocoaPods, Scrum, Kanban</p>
-        </div>
-        <div class="tile t-wide reveal">
-          <h3>Web</h3>
-          <p>TypeScript, React, Astro, Cloudflare Workers, Vitest, Playwright</p>
-        </div>
-        <div class="tile t-wide reveal">
-          <h3>Android</h3>
-          <p>Kotlin, Java</p>
-        </div>
-        <div class="tile t-wide t-accent reveal">
-          <h3 data-i18n="skills.edu">Formação</h3>
-          <p data-i18n="skills.edu.v">Engenharia de Computação · FHO Uniararas · Inglês avançado</p>
-        </div>
-      </div>
     </section>
 
     <!-- CONTATO -->
     <section id="contato" class="wrap section">
       <div class="cta reveal">
         <h2 data-i18n="contact.title">Vamos conversar?</h2>
-        <p data-i18n="contact.text">Procuro uma vaga de desenvolvedor iOS, no Brasil ou remota, em um time que leve qualidade e produto a sério. Se é o caso da sua empresa, me chama.</p>
-        <div class="actions center">
+        <p data-i18n="contact.text">Procuro uma vaga de desenvolvedor iOS, no Brasil ou remota. Se a sua empresa está contratando, me escreve.</p>
+        <div class="actions">
           <a class="btn primary" href="mailto:lucasalves0828@gmail.com" data-i18n="contact.email">Enviar e-mail</a>
           <a class="btn" href="https://www.linkedin.com/in/lucasalves08" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="https://github.com/lucasalves08" target="_blank" rel="noopener">GitHub</a>
@@ -262,10 +201,8 @@
     </section>
   </main>
 
-  <footer class="wrap footer">
-    <span>© 2026 Lucas Santos</span>
-    <span data-i18n="footer.made">Feito à mão, sem framework.</span>
-  </footer>
-  <script src="i18n.js?v=11"></script>
+  <footer class="wrap footer">© 2026 Lucas Santos</footer>
+  <script src="i18n.js?v=25"></script>
+  <script type="module" src="site.js?v=9"></script>
 </body>
 </html>
